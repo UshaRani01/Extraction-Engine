@@ -1,0 +1,16 @@
+INVOICE
+Vendor: Acme Industrial Supplies Pvt Ltd
+GST: 29ABCDE1234F1Z5
+Invoice Number: INV-2026-002
+PO Number: PO-2026-1002
+Currency: USD
+Payment Terms: Net 15 days
+
+Line Items:
+1) Material: Steel Rod 10mm | Quantity: 120 | Unit Price: 55 | Tax: 18
+2) Material: Copper Wire Coil | Quantity: 40 | Unit Price: 130 | Tax: 18
+3) Material: Brass Plate | Quantity: 10 | Unit Price: 90 | Tax: 18
+
+Subtotal: 12700
+Tax Total: 2286
+Grand Total: 14986

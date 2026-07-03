@@ -1,0 +1,10 @@
+{
+  "policies": [
+    "Policy 1: Maximum discount allowed is 15% unless CFO approval is attached.",
+    "Policy 2: Invoice currency must match approved PO currency.",
+    "Policy 3: Invoice quantity must not exceed delivered quantity.",
+    "Policy 4: GST number on invoice must match GST on PO.",
+    "Policy 5: Payment terms must not be shorter than approved PO terms without approval.",
+    "Policy 6: Items not present on PO require procurement exception approval."
+  ]
+}
